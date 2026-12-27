@@ -23,12 +23,13 @@
 <!-- ───────────────────────── 한국어 ───────────────────────── -->
 <section id="ko" lang="ko">
 <h1>개인정보처리방침</h1>
-<p class="muted">시행일: 2026년 12월 25일</p>
+<p class="muted">시행일: 2026년 12월 26일</p>
 
 <p>이 방침은 개인 개발자 zerogravitymeat(이하 "개발자")이 만든 아래 앱(이하 "앱")에 적용됩니다. 1~7장은 모든 앱에 공통으로 적용되고, 앱마다 다른 내용은 8장 <a href="#apps">앱별 내용</a>에 적습니다.</p>
 <ul>
 <li><a href="#damadama">담아담아 장보기</a></li>
 <li><a href="#damasunap">담아담아 수납</a></li>
+<li><a href="#damajucha">담아담아 주차</a></li>
 <li><a href="#fitness-timer">Fitness Timer</a></li>
 <li><a href="#clocktopus-cube">Clocktopus Cube</a></li>
 </ul>
@@ -73,11 +74,12 @@
 <ul>
 <li><b>광고</b>: 있음 (4장). 광고 제거를 사면 없음.</li>
 <li><b>결제</b>: 광고 제거 (5장).</li>
-<li><b>기기에 저장하는 정보</b>: 장보기 목록, 품목, 담은 가격, 매장 이름, 장보기 기록, 한 달 예산, 가격표에서 고친 품목명 기억, 앱 설정, 광고 제거 구매 여부. 기록 화면과 설정 화면에서 일부를 직접 지울 수 있습니다.</li>
+<li><b>기기에 저장하는 정보</b>: 장보기 목록, 품목, 담은 가격, 매장 이름, 장보기 기록, 한 달 예산, 가격표에서 고친 품목명 기억, 품목명 번역, 앱 설정, 광고 제거 구매 여부. 기록 화면과 설정 화면에서 일부를 직접 지울 수 있습니다.</li>
 <li><b>카메라와 사진</b>: 가격표를 찍거나 갤러리에서 고른 사진에서 가격과 품목명을 읽습니다 (3장).</li>
 <li><b>클립보드</b>: 앱을 열 때 복사해 둔 장보기 메시지가 있는지 확인해, 목록으로 가져올지 물어봅니다. 내용은 휴대폰 안에서만 확인하며, 설정의 [복사한 메시지 알림]에서 끌 수 있습니다.</li>
 <li><b>환율</b>: [다른 통화로 함께 보기]를 켜 두면, 유로와 원의 환율을 받기 위해 유럽중앙은행(ECB)의 공개 기준환율 파일(ecb.europa.eu)을 내려받습니다. 보내는 것은 파일 요청뿐이며 장보기 내용이나 이용자 정보는 보내지 않습니다. 다른 웹사이트에 접속할 때와 마찬가지로 ECB 서버에는 접속한 IP 주소가 남을 수 있습니다. 설정에서 끌 수 있습니다.</li>
-<li><b>권한</b>: 카메라, 인터넷(광고, 결제, 환율 받기에 사용), 블루투스(스마트 안경 연결용, 현재 출시 버전에서는 사용하지 않음).</li>
+<li><b>품목명 번역</b>: 외국 가격표의 품목명을 화면 언어로 함께 보여 줄 때, 휴대폰 안에서 동작하는 번역(Google ML Kit)을 씁니다. 품목명은 휴대폰 밖으로 보내지 않습니다. 처음 한 번, 이용자가 [번역 모델 받기]나 [지금 받기]를 누르면 언어별 번역 모델(언어당 약 30MB)을 Google 서버에서 내려받으며, 이때 Google 서버에 접속한 IP 주소가 남을 수 있습니다. 번역 결과는 휴대폰에만 저장하며, 설정에서 끄거나 지울 수 있습니다.</li>
+<li><b>권한</b>: 카메라, 인터넷(광고, 결제, 환율 받기, 번역 모델 받기에 사용), 블루투스(스마트 안경 연결용, 현재 출시 버전에서는 사용하지 않음).</li>
 <li><b>공유</b>: [목록 보내기]를 누르면 이용자가 고른 앱으로 목록 글이 전달됩니다 (6장).</li>
 </ul>
 </div>
@@ -92,6 +94,22 @@
 <li><b>카메라와 사진</b>: 칸 안을 찍어 두거나 앨범에서 고릅니다. 사진은 휴대폰에만 저장하며, 개발자나 다른 곳으로 보내지 않습니다.</li>
 <li><b>백업 파일</b>: [파일로 내보내기]를 누르면 칸·물건 목록을 담은 파일을 만들어 이용자가 고른 곳으로 보냅니다 (6장). 칸 사진은 이 파일에 들어가지 않습니다. [파일에서 가져오기]는 이용자가 고른 파일만 읽습니다.</li>
 <li><b>권한</b>: 인터넷(광고와 결제에만 사용). iOS에서는 칸 사진을 찍을 때 카메라, 앨범에서 고를 때 사진 접근을 묻습니다. Android에서는 시스템 카메라와 사진 선택기를 쓰므로 카메라 권한을 따로 요청하지 않습니다.</li>
+</ul>
+</div>
+
+<div class="app" id="damajucha">
+<h3>담아담아 주차</h3>
+<p>주차한 곳의 기둥 표지판을 찍어 층·구역을 남기고, 주차 요금과 무료 시간을 알려 주는 앱입니다.</p>
+<ul>
+<li><b>광고</b>: 있음 (4장). 광고 제거를 사면 없음.</li>
+<li><b>결제</b>: 광고 제거 (5장).</li>
+<li><b>기기에 저장하는 정보</b>: 차(이름, 번호판, 색), 주차 기록(층, 구역, 메모, 세운 시각과 나온 시각, 주차장, 요금 규칙, 예상·낸 요금, 주차한 위치), 기둥 사진, 자주 가는 주차장(이름, 위치, 요금 규칙, 메모), 시간 알림, 앱 설정, 광고 제거 구매 여부.</li>
+<li><b>위치</b>: [주차했어요]를 누를 때 위치를 한 번 받아 주차 기록에 남기고, 차 찾기 화면이 열려 있는 동안 지금 위치를 받아 차까지의 방향과 거리를 계산합니다. 주차장의 [지금 위치로]를 누르면 그 위치를 주차장 위치로 저장합니다. 앱을 쓰는 동안에만 받으며 백그라운드 위치는 요청하지 않습니다. 위치는 휴대폰에만 저장하며, 개발자나 다른 곳으로 보내지 않습니다. 위치 권한을 거절해도 위치 없이 모든 기능을 쓸 수 있습니다.</li>
+<li><b>카메라와 사진</b>: 기둥 표지판을 찍어 휴대폰 안에서 층과 구역을 읽습니다 (3장). 사진은 주차 기록과 함께 휴대폰에만 저장하며, 나온 뒤 설정한 기간(기본 30일)이 지나면 자동으로 지웁니다.</li>
+<li><b>지도 앱 길 안내</b>: 차 찾기에서 [지도로 길 안내]를 누르면, 이용자가 고른 지도 앱(구글 지도, 한국에서는 네이버 지도·카카오맵, 또는 휴대폰의 기본 지도 앱)에 도착지(차 위치)와 지금 위치를 넘겨 길 안내를 엽니다. 이후의 처리는 그 지도 앱의 정책을 따릅니다.</li>
+<li><b>보내기</b>: 주차 카드의 [보내기]를 누르면 자리·시각·메모와, 위치가 있으면 그 위치의 구글 지도 링크, 기둥 사진을 이용자가 고른 앱으로 보냅니다 (6장).</li>
+<li><b>백업 파일</b>: [파일로 내보내기]를 누르면 차·주차장·주차 기록(위치 포함)을 담은 파일을 만들어 이용자가 고른 곳으로 보냅니다 (6장). 기둥 사진은 이 파일에 들어가지 않습니다. [파일에서 가져오기]는 이용자가 고른 파일만 읽습니다.</li>
+<li><b>권한</b>: 카메라, 위치(앱 사용 중에만), 알림과 정확한 알람(무료 시간이 끝나기 전·맞춘 시각에 알림), 기기 시작 시 실행(재부팅 뒤 알림을 다시 예약), 인터넷(광고와 결제에만 사용).</li>
 </ul>
 </div>
 
@@ -131,12 +149,13 @@
 <!-- ───────────────────────── English ───────────────────────── -->
 <section id="en" lang="en">
 <h1>Privacy Policy</h1>
-<p class="muted">Effective date: December 25, 2026</p>
+<p class="muted">Effective date: December 26, 2026</p>
 
 <p>This policy applies to the apps listed below (the "Apps") made by the independent developer zerogravitymeat (the "Developer"). Sections 1–7 apply to all Apps; what differs from app to app is described in Section 8, <a href="#en-apps">App details</a>.</p>
 <ul>
 <li><a href="#en-damadama">DamaDama Shopping (담아담아 장보기)</a></li>
 <li><a href="#en-damasunap">DamaDama Storage (담아담아 수납)</a></li>
+<li><a href="#en-damajucha">DamaDama Parking (담아담아 주차)</a></li>
 <li><a href="#en-fitness-timer">Fitness Timer</a></li>
 <li><a href="#en-clocktopus-cube">Clocktopus Cube</a></li>
 </ul>
@@ -181,11 +200,12 @@
 <ul>
 <li><b>Ads</b>: Yes (Section 4). None after purchasing ad removal.</li>
 <li><b>Purchases</b>: Ad removal (Section 5).</li>
-<li><b>Stored on your device</b>: shopping lists, items, prices added, store names, shopping history, monthly budget, remembered item-name corrections, app settings, and whether you purchased ad removal. You can delete some of this yourself on the history and settings screens.</li>
+<li><b>Stored on your device</b>: shopping lists, items, prices added, store names, shopping history, monthly budget, remembered item-name corrections, item name translations, app settings, and whether you purchased ad removal. You can delete some of this yourself on the history and settings screens.</li>
 <li><b>Camera and photos</b>: reads prices and item names from price tags you photograph or photos you pick from your gallery (Section 3).</li>
 <li><b>Clipboard</b>: when you open the App, it checks whether you copied a shopping message and asks whether to import it as a list. The content is checked only on your phone, and you can turn this off in Settings ([Copied message alert]).</li>
 <li><b>Exchange rates</b>: if you turn on [Show in another currency], the App downloads the European Central Bank's public reference rate file (ecb.europa.eu) to get the euro–won exchange rate. Only the file request is sent; no shopping data or information about you is sent. As with visiting any website, the ECB server may record the IP address that connected. You can turn this off in Settings.</li>
-<li><b>Permissions</b>: camera; internet (used for ads, purchases, and downloading exchange rates); Bluetooth (for connecting smart glasses; not used in the current release).</li>
+<li><b>Item name translation</b>: to show item names from foreign price tags in the app language, the App uses on-device translation (Google ML Kit). Item names never leave your phone. The first time, when you tap [Download translation model] or [Download now], the App downloads a translation model for each language (about 30 MB per language) from Google servers, which may record the IP address that connected. Translations are stored only on your phone, and you can turn this off or delete them in Settings.</li>
+<li><b>Permissions</b>: camera; internet (used for ads, purchases, and downloading exchange rates and translation models); Bluetooth (for connecting smart glasses; not used in the current release).</li>
 <li><b>Sharing</b>: [Send list] passes the list text to the app you choose (Section 6).</li>
 </ul>
 </div>
@@ -200,6 +220,22 @@
 <li><b>Camera and photos</b>: photograph the inside of a box or pick a photo from your album. Photos stay on your phone and are not sent to the Developer or anywhere else.</li>
 <li><b>Backup file</b>: [Export to file] creates a file with your boxes and items and sends it where you choose (Section 6). Box photos are not included in this file. [Import from file] reads only the file you pick.</li>
 <li><b>Permissions</b>: internet (used only for ads and purchases). On iOS the App asks for camera access when you photograph a box, and photo access when you pick from your album. On Android the App uses the system camera and photo picker, so it does not request the camera permission.</li>
+</ul>
+</div>
+
+<div class="app" id="en-damajucha">
+<h3>DamaDama Parking (담아담아 주차)</h3>
+<p>An app that photographs the pillar sign where you parked to save the floor and zone, and tells you the parking fee and free time.</p>
+<ul>
+<li><b>Ads</b>: Yes (Section 4). None after purchasing ad removal.</li>
+<li><b>Purchases</b>: Ad removal (Section 5).</li>
+<li><b>Stored on your device</b>: cars (name, plate number, color), parking records (floor, zone, memo, parked and exit times, parking lot, fee rule, estimated and paid fees, parked location), pillar photos, frequent parking lots (name, location, fee rule, memo), time reminders, app settings, and whether you purchased ad removal.</li>
+<li><b>Location</b>: when you tap [I parked], the App gets your location once and saves it with the parking record. While the Find My Car screen is open, it gets your current location to calculate the direction and distance to your car. When you tap [Use current location] for a parking lot, it saves that location as the lot's location. Location is used only while you use the App; background location is not requested. Location stays on your phone and is not sent to the Developer or anywhere else. If you deny the location permission, every feature still works without location.</li>
+<li><b>Camera and photos</b>: reads the floor and zone from the pillar sign you photograph, on your phone (Section 3). Photos are stored only on your phone with the parking record and are deleted automatically after the period you set (30 days by default) once you have left.</li>
+<li><b>Map app directions</b>: when you tap [Directions in map app] on the Find My Car screen, the App passes the destination (your car's location) and your current location to the map app you choose (Google Maps, Naver Map or KakaoMap in Korea, or your phone's default map app) to open walking directions. From then on, that map app's policy applies.</li>
+<li><b>Share</b>: [Share] on the parking card passes the spot, time, memo, a Google Maps link to the location if there is one, and the pillar photo to the app you choose (Section 6).</li>
+<li><b>Backup file</b>: [Export to file] creates a file with your cars, parking lots, and parking records (including locations) and sends it where you choose (Section 6). Pillar photos are not included in this file. [Import from file] reads only the file you pick.</li>
+<li><b>Permissions</b>: camera; location (only while using the App); notifications and exact alarms (reminders before free time ends and at times you set); run at startup (to reschedule reminders after a reboot); internet (used only for ads and purchases).</li>
 </ul>
 </div>
 
