@@ -23,7 +23,7 @@
 <!-- ───────────────────────── 한국어 ───────────────────────── -->
 <section id="ko" lang="ko">
 <h1>개인정보처리방침</h1>
-<p class="muted">시행일: 2026년 12월 26일</p>
+<p class="muted">시행일: 2026년 12월 29일</p>
 
 <p>이 방침은 개인 개발자 zerogravitymeat(이하 "개발자")이 만든 아래 앱(이하 "앱")에 적용됩니다. 1~7장은 모든 앱에 공통으로 적용되고, 앱마다 다른 내용은 8장 <a href="#apps">앱별 내용</a>에 적습니다.</p>
 <ul>
@@ -79,6 +79,7 @@
 <li><b>클립보드</b>: 앱을 열 때 복사해 둔 장보기 메시지가 있는지 확인해, 목록으로 가져올지 물어봅니다. 내용은 휴대폰 안에서만 확인하며, 설정의 [복사한 메시지 알림]에서 끌 수 있습니다.</li>
 <li><b>환율</b>: [다른 통화로 함께 보기]를 켜 두면, 유로와 원의 환율을 받기 위해 유럽중앙은행(ECB)의 공개 기준환율 파일(ecb.europa.eu)을 내려받습니다. 보내는 것은 파일 요청뿐이며 장보기 내용이나 이용자 정보는 보내지 않습니다. 다른 웹사이트에 접속할 때와 마찬가지로 ECB 서버에는 접속한 IP 주소가 남을 수 있습니다. 설정에서 끌 수 있습니다.</li>
 <li><b>품목명 번역</b>: 외국 가격표의 품목명을 화면 언어로 함께 보여 줄 때, 휴대폰 안에서 동작하는 번역(Google ML Kit)을 씁니다. 품목명은 휴대폰 밖으로 보내지 않습니다. 처음 한 번, 이용자가 [번역 모델 받기]나 [지금 받기]를 누르면 언어별 번역 모델(언어당 약 30MB)을 Google 서버에서 내려받으며, 이때 Google 서버에 접속한 IP 주소가 남을 수 있습니다. 번역 결과는 휴대폰에만 저장하며, 설정에서 끄거나 지울 수 있습니다.</li>
+<li><b>담아담아 수납과 함께 쓰기</b>: 같은 휴대폰에 담아담아 수납이 있으면(Android), 장보기 목록과 추천 품목의 이름을 수납 앱에 물어 집에 있는 수량과 칸 번호를 받아 보여 줍니다. 품목 이름과 답은 휴대폰 안에서 두 앱 사이에서만 오가며, 받은 내용은 저장하지 않고 휴대폰 밖으로 보내지 않습니다. 수납 앱 설정의 [장보기에 보여 주기]에서 끌 수 있습니다. 또 [수납에서 찾기]를 누르거나 수납에서 [장보기에 담기]를 누르면, 품목 이름을 담은 링크로 상대 앱을 엽니다. 링크로 받은 품목은 이용자가 목록을 고르고 [목록에 넣기]를 눌러야 저장됩니다.</li>
 <li><b>권한</b>: 카메라, 인터넷(광고, 결제, 환율 받기, 번역 모델 받기에 사용), 블루투스(스마트 안경 연결용, 현재 출시 버전에서는 사용하지 않음).</li>
 <li><b>공유</b>: [목록 보내기]를 누르면 이용자가 고른 앱으로 목록 글이 전달됩니다 (6장).</li>
 </ul>
@@ -93,6 +94,7 @@
 <li><b>기기에 저장하는 정보</b>: 칸(번호, 종류, 이름, 장소), 칸에 든 물건과 수량, 칸 사진, 장소 이름, 앱 설정, 모두 쓰기 구매 여부.</li>
 <li><b>카메라와 사진</b>: 칸 안을 찍어 두거나 앨범에서 고릅니다. 사진은 휴대폰에만 저장하며, 개발자나 다른 곳으로 보내지 않습니다.</li>
 <li><b>백업 파일</b>: [파일로 내보내기]를 누르면 칸·물건 목록을 담은 파일을 만들어 이용자가 고른 곳으로 보냅니다 (6장). 칸 사진은 이 파일에 들어가지 않습니다. [파일에서 가져오기]는 이용자가 고른 파일만 읽습니다.</li>
+<li><b>담아담아 장보기와 함께 쓰기</b>: 같은 휴대폰의 담아담아 장보기가 품목 이름을 물으면(Android), 그 이름에 맞는 물건의 이름, 수량, 칸 번호와 종류, 장소 이름만 답합니다. 물건 전체 목록은 넘기지 않고, 앱 서명을 확인해 담아담아 장보기에만 답하며, 휴대폰 밖으로 보내지 않습니다. 설정의 [장보기에 보여 주기]에서 끌 수 있습니다. 또 [장보기에 담기]를 누르면 물건 이름을 담은 링크로 장보기를 엽니다.</li>
 <li><b>권한</b>: 인터넷(광고와 결제에만 사용). iOS에서는 칸 사진을 찍을 때 카메라, 앨범에서 고를 때 사진 접근을 묻습니다. Android에서는 시스템 카메라와 사진 선택기를 쓰므로 카메라 권한을 따로 요청하지 않습니다.</li>
 </ul>
 </div>
@@ -149,7 +151,7 @@
 <!-- ───────────────────────── English ───────────────────────── -->
 <section id="en" lang="en">
 <h1>Privacy Policy</h1>
-<p class="muted">Effective date: December 26, 2026</p>
+<p class="muted">Effective date: December 29, 2026</p>
 
 <p>This policy applies to the apps listed below (the "Apps") made by the independent developer zerogravitymeat (the "Developer"). Sections 1–7 apply to all Apps; what differs from app to app is described in Section 8, <a href="#en-apps">App details</a>.</p>
 <ul>
@@ -205,6 +207,7 @@
 <li><b>Clipboard</b>: when you open the App, it checks whether you copied a shopping message and asks whether to import it as a list. The content is checked only on your phone, and you can turn this off in Settings ([Copied message alert]).</li>
 <li><b>Exchange rates</b>: if you turn on [Show in another currency], the App downloads the European Central Bank's public reference rate file (ecb.europa.eu) to get the euro–won exchange rate. Only the file request is sent; no shopping data or information about you is sent. As with visiting any website, the ECB server may record the IP address that connected. You can turn this off in Settings.</li>
 <li><b>Item name translation</b>: to show item names from foreign price tags in the app language, the App uses on-device translation (Google ML Kit). Item names never leave your phone. The first time, when you tap [Download translation model] or [Download now], the App downloads a translation model for each language (about 30 MB per language) from Google servers, which may record the IP address that connected. Translations are stored only on your phone, and you can turn this off or delete them in Settings.</li>
+<li><b>Using with DamaDama Storage</b>: if DamaDama Storage is on the same phone (Android), the App asks it about the item names on your shopping lists and suggestions, and shows how many you have at home and in which box. Item names and answers pass only between the two apps on your phone; the answers are not saved and never leave your phone. You can turn this off in the Storage app's settings ([Show in Shopping]). Tapping [Find in Storage], or [Add to shopping list] in the Storage app, opens the other app with a link containing the item name. An item received by link is saved only after you pick a list and tap [Add to list].</li>
 <li><b>Permissions</b>: camera; internet (used for ads, purchases, and downloading exchange rates and translation models); Bluetooth (for connecting smart glasses; not used in the current release).</li>
 <li><b>Sharing</b>: [Send list] passes the list text to the app you choose (Section 6).</li>
 </ul>
@@ -219,6 +222,7 @@
 <li><b>Stored on your device</b>: boxes (number, type, name, place), the items in each box and their quantities, box photos, place names, app settings, and whether you purchased the full version.</li>
 <li><b>Camera and photos</b>: photograph the inside of a box or pick a photo from your album. Photos stay on your phone and are not sent to the Developer or anywhere else.</li>
 <li><b>Backup file</b>: [Export to file] creates a file with your boxes and items and sends it where you choose (Section 6). Box photos are not included in this file. [Import from file] reads only the file you pick.</li>
+<li><b>Using with DamaDama Shopping</b>: when DamaDama Shopping on the same phone asks about item names (Android), the App answers only with the matching items' names, quantities, box numbers and types, and place names. It never hands over your full item list, answers only DamaDama Shopping after checking its app signature, and sends nothing off your phone. You can turn this off in Settings ([Show in Shopping]). Tapping [Add to shopping list] opens DamaDama Shopping with a link containing the item name.</li>
 <li><b>Permissions</b>: internet (used only for ads and purchases). On iOS the App asks for camera access when you photograph a box, and photo access when you pick from your album. On Android the App uses the system camera and photo picker, so it does not request the camera permission.</li>
 </ul>
 </div>
